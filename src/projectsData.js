@@ -190,6 +190,24 @@ export const projects = [
     ],
   },
   {
+    slug: 'kabodhi',
+    title: 'Kabodhi',
+    category: 'E-Commerce',
+    group: 'E-Commerce',
+    type: 'web',
+    image: '/projects/kabodhi.webp',
+    tags: [],
+    description: 'Tienda online de bienestar con adaptógenos, aromas y velas: catálogo por categoría, buscador y carrito.',
+    lede: 'Una tienda online de bienestar que se siente como su producto: natural, cálida y simple de recorrer.',
+    url: 'https://kabodhi.online/',
+    duration: '',
+    results: '',
+    cases: [
+      { title: 'Catálogo fácil de recorrer', text: 'Adaptógenos, aromas, velas y combos separados por categoría, con buscador por nombre y orden a elección.' },
+      { title: 'Beneficios siempre a la vista', text: 'Descuento por transferencia, cuotas y envíos se ven mientras se recorre la tienda, sin tener que buscarlos.' },
+    ],
+  },
+  {
     // Contenido a nivel producto, tomado del documento del portal.
     slug: 'aguilasoft',
     title: 'AguilaSoft',
