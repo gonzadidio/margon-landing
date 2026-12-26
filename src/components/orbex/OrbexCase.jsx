@@ -1,10 +1,11 @@
 import { Fragment, useEffect, useState } from 'react'
 import {
-  ArrowLeft, ArrowRight, ArrowDown, Check,
+  ArrowLeft, ArrowDown, Check,
   Users, DollarSign, Megaphone, Share2,
 } from 'lucide-react'
 import Logo from '../Logo'
 import LanguageToggle from '../LanguageToggle'
+import CierreMargon from '../CierreMargon'
 import { useDynamicFavicon } from '../../hooks/useDynamicFavicon'
 import { useI18n, useContenidoDe } from '../../i18n'
 import { getContenido } from './contenido'
@@ -42,7 +43,7 @@ export default function OrbexCase() {
         <Desafio />
         <Funcionalidades />
         <Sistema />
-        <Cierre />
+        <CierreMargon />
       </main>
     </div>
   )
@@ -415,30 +416,5 @@ function PanelMock({ conGraficos = false }) {
         )}
       </div>
     </div>
-  )
-}
-
-/* ---------- Cierre ---------- */
-
-function Cierre() {
-  const { cierre } = useContenido()
-
-  return (
-    <section className="cs-cierre">
-      <div className="cs-cierre-patron" aria-hidden="true" />
-      <div className="cs-container cs-cierre-content">
-        <h2>
-          {cierre.tituloAntes} <span className="gradient-text">{cierre.tituloResaltado}</span>{' '}
-          {cierre.tituloDespues}<br />{cierre.tituloLinea2}
-        </h2>
-        <p>{cierre.bajada}</p>
-        <div className="cs-cierre-botones">
-          <a href="/#contacto" className="cs-btn cs-btn-primario">
-            {cierre.boton} <ArrowRight size={15} />
-          </a>
-          <a href="/#proyectos" className="cs-btn cs-btn-outline">{cierre.verOtros}</a>
-        </div>
-      </div>
-    </section>
   )
 }
