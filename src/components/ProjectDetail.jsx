@@ -59,14 +59,16 @@ export default function ProjectDetail({ slug }) {
         </header>
 
         {/* Meta */}
-        <section className="mt-12 grid gap-4 sm:grid-cols-3">
-          <MetaCard icon={Wrench} title={t('detalle.tecnologias')}>
-            <div className="flex flex-wrap gap-1.5">
-              {p.tags.map((t) => (
-                <span key={t} className="rounded-full border border-white/10 px-2.5 py-1 text-[11px] font-mono text-surface-200/60">{t}</span>
-              ))}
-            </div>
-          </MetaCard>
+        <section className="mt-12 grid gap-4 empty:hidden sm:grid-cols-3">
+          {p.tags.length > 0 && (
+            <MetaCard icon={Wrench} title={t('detalle.tecnologias')}>
+              <div className="flex flex-wrap gap-1.5">
+                {p.tags.map((t) => (
+                  <span key={t} className="rounded-full border border-white/10 px-2.5 py-1 text-[11px] font-mono text-surface-200/60">{t}</span>
+                ))}
+              </div>
+            </MetaCard>
+          )}
           {p.duration && <MetaCard icon={Clock} title={t('detalle.duracion')}><p className="text-sm text-surface-200/70 leading-relaxed">{p.duration}</p></MetaCard>}
           {p.results && <MetaCard icon={TrendingUp} title={t('detalle.resultados')}><p className="text-sm text-surface-200/70 leading-relaxed">{p.results}</p></MetaCard>}
         </section>
