@@ -4820,6 +4820,253 @@ html{scrollbar-width:thin;scrollbar-color:rgba(233,245,238,.16) transparent}
 }
 
 /* ============================================================
+   Caso MV Automotores (prefijo .mv-)
+   Mezcla de las dos marcas: el fondo, la trama de puntos y el texto son
+   de Margon; la condensada en mayúsculas y las tres franjas, de MV.
+   ============================================================ */
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/barlow-condensed-600.woff2') format('woff2');
+}
+
+.mv {
+  --mv-celeste: #09aee3;
+  --mv-azul: #167bda;
+  --mv-rojo: #f60322;
+  --mv-muted: #a0a8a5;
+  --mv-borde: rgba(255, 255, 255, 0.12);
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: #0a0f0d;
+  color: #f4f4f6;
+}
+
+/* La trama de puntos de Margon, desvanecida hacia abajo */
+.mv::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -1;
+  height: 1100px;
+  pointer-events: none;
+  opacity: 0.16;
+  background-image: radial-gradient(circle, #6db24f 1px, transparent 1px);
+  background-size: 22px 22px;
+  -webkit-mask-image: linear-gradient(#000, transparent);
+  mask-image: linear-gradient(#000, transparent);
+}
+
+.mv-celeste { --tono: var(--mv-celeste); }
+.mv-azul { --tono: var(--mv-azul); }
+.mv-rojo { --tono: var(--mv-rojo); }
+
+.mv-container {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.mv-topbar {
+  position: relative;
+  z-index: 2;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(10, 15, 13, 0.84);
+}
+
+.mv-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mv-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--mv-muted);
+  font-size: 13px;
+  transition: color 0.25s;
+}
+
+.mv-volver:hover { color: #fff; }
+
+.mv h1,
+.mv-paso h2,
+.mv-formas h2,
+.mv-formas h3 {
+  margin: 0;
+  color: #fff;
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-weight: 600;
+  line-height: 0.98;
+  text-transform: uppercase;
+}
+
+.mv h1 { font-size: clamp(54px, 9vw, 116px); }
+.mv-paso h2,
+.mv-formas h2 { font-size: clamp(36px, 4.6vw, 58px); }
+
+.mv-bajada {
+  max-width: 500px;
+  margin: 0;
+  color: var(--mv-muted);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* ---- Hero ---- */
+.mv-hero { position: relative; padding: 64px 0 96px; }
+.mv-hero-copy { position: relative; }
+.mv-logo { width: 116px; height: auto; margin-bottom: 34px; }
+
+.mv-tricolor {
+  display: block;
+  width: 96px;
+  height: 4px;
+  margin: 26px 0;
+  background: linear-gradient(90deg, #09aee3 33.3%, #025db7 33.3% 66.6%, #f60322 66.6%);
+}
+
+.mv-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 30px;
+  padding: 14px 24px;
+  border-radius: 5px;
+  background: #0f6cc4;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.mv-btn:hover { background: #025db7; }
+
+/* Las tres franjas del logo, con su misma inclinación */
+.mv-franjas {
+  position: absolute;
+  top: 0;
+  right: max(-40px, calc(50% - 640px));
+  display: flex;
+  gap: 14px;
+  height: 620px;
+  transform: skewX(-25deg);
+  transform-origin: top;
+  -webkit-mask-image: linear-gradient(#000 55%, transparent);
+  mask-image: linear-gradient(#000 55%, transparent);
+}
+
+.mv-franjas i { width: 92px; }
+.mv-franjas i:nth-child(1) { background: #09aee3; }
+.mv-franjas i:nth-child(2) { background: #025db7; }
+.mv-franjas i:nth-child(3) { background: #f60322; }
+
+.mv-captura {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--mv-borde);
+  border-radius: 8px;
+}
+
+.mv-hero-visual { position: relative; margin-top: 64px; padding-right: 9%; }
+
+.mv-celular {
+  position: absolute;
+  right: 0;
+  bottom: -40px;
+  width: 23%;
+  height: auto;
+  border: 6px solid #1a1f1d;
+  border-radius: 26px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 26px 60px rgba(0, 0, 0, 0.7);
+}
+
+/* ---- Recorrido ---- */
+.mv-pasos { padding: 40px 0 56px; }
+.mv-paso { padding: 56px 0; }
+
+.mv-paso-copy {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 40px;
+  margin-bottom: 34px;
+}
+
+.mv-paso-copy p { margin: 0; color: var(--mv-muted); font-size: 17px; line-height: 1.6; }
+
+/* Cada título arranca con una franja, en el orden del logo */
+.mv-paso h2 { display: flex; gap: 20px; }
+
+.mv-paso h2::before {
+  content: '';
+  flex: 0 0 11px;
+  margin-left: 12px;
+  background: var(--tono);
+  transform: skewX(-25deg);
+}
+
+/* ---- Financiación, permuta y consignación: escalonadas como en su sitio ---- */
+.mv-formas { padding: 88px 0 112px; }
+.mv-formas .mv-bajada { margin-top: 16px; }
+
+.mv-formas ul { display: grid; gap: 12px; margin: 44px 0 0; padding: 0; list-style: none; }
+
+.mv-formas li {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 24px;
+  overflow: hidden;
+  width: calc(100% - 96px);
+  padding: 30px 32px 30px 76px;
+  border: 1px solid var(--mv-borde);
+  background: #111715;
+}
+
+.mv-formas li:nth-child(2) { margin-left: 48px; }
+.mv-formas li:nth-child(3) { margin-left: 96px; }
+
+.mv-formas li::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 26px;
+  width: 11px;
+  background: var(--tono);
+  transform: skewX(-25deg);
+}
+
+.mv-formas h3 { font-size: 30px; }
+.mv-formas li p { margin: 0; color: var(--mv-muted); font-size: 16px; line-height: 1.5; }
+
+.mv .cs-cierre { border-top: 1px solid rgba(255, 255, 255, 0.07); }
+
+@media (max-width: 760px) {
+  .mv-container { width: calc(100% - 36px); }
+  .mv-hero { padding: 44px 0 72px; }
+  .mv-franjas { right: -58px; height: 250px; gap: 7px; }
+  .mv-franjas i { width: 26px; }
+  .mv-hero-visual { margin-top: 48px; padding: 0 0 150px; }
+  .mv-celular { width: 48%; bottom: 0; }
+  .mv-paso { padding: 36px 0; }
+  .mv-paso-copy { grid-template-columns: 1fr; gap: 18px; margin-bottom: 24px; }
+  .mv-formas { padding: 56px 0 72px; }
+  .mv-formas li { grid-template-columns: 1fr; gap: 8px; width: calc(100% - 24px); padding: 22px 18px 22px 62px; }
+  .mv-formas li:nth-child(2) { margin-left: 12px; }
+  .mv-formas li:nth-child(3) { margin-left: 24px; }
+}
+
+/* ============================================================
    Panel interno · agregados del rediseño (ERP)
    ============================================================ */
 .ad-btn-danger{background:rgba(239,68,68,.12);color:#fca5a5}

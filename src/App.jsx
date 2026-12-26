@@ -15,6 +15,7 @@ import ComexTrackerCase from './components/comex/ComexTrackerCase'
 import AguilaSoftCase from './components/aguila/AguilaSoftCase'
 import GestioCase from './components/gestio/GestioCase'
 import BarCase from './components/bar/BarCase'
+import MvCase from './components/mv/MvCase'
 import AdminApp from './admin/AdminApp'
 import PortalApp from './portal/PortalApp'
 import { LanguageProvider } from './i18n'
@@ -62,6 +63,7 @@ export default function App() {
     if (slug === 'gestio') return publico(<GestioCase />)
     // bar-app y bar-admin eran dos casos: los links viejos siguen andando
     if (['bar', 'bar-app', 'bar-admin'].includes(slug)) return publico(<BarCase />)
+    if (slug === 'mv-automotores') return publico(<MvCase />)
     return publico(<ProjectDetail slug={slug} />)
   }
 

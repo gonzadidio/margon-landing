@@ -118,6 +118,22 @@ export const projects = [
     ],
   },
   {
+    // El caso completo se arma en components/mv/.
+    slug: 'mv-automotores',
+    title: 'MV Automotores',
+    category: 'Agencia de autos',
+    group: 'Web',
+    type: 'web',
+    image: '/projects/mv/portada.webp',
+    tags: [],
+    description: 'Sitio de una agencia de autos: catálogo con filtros, ficha por vehículo, consulta por WhatsApp y turnos para visitar el local.',
+    lede: 'El stock con su precio, la consulta por WhatsApp y el turno para ir a ver el auto, en el mismo sitio.',
+    url: 'https://www.mvautomotores.com.ar/',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
     // App de clientes y panel del local, en un solo caso. Se arma en
     // components/bar/. El nombre del bar no se muestra.
     slug: 'bar',

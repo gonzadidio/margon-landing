@@ -75,6 +75,15 @@ export const projectsEn = {
     ],
   },
 
+  'mv-automotores': {
+    category: 'Car Dealership',
+    description: 'A car dealership website: catalogue with filters, a page per vehicle, WhatsApp enquiries and bookings to visit the showroom.',
+    lede: 'The stock with its prices, WhatsApp enquiries and a booking to go and see the car, all on one site.',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+
   bar: {
     category: 'Hospitality',
     description: "A bar's app and the panel that runs it: orders, bookings, wallet, promos and VIP tiers in a single system.",
