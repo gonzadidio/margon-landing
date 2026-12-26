@@ -75,28 +75,13 @@ export const projectsEn = {
     ],
   },
 
-  'bar-app': {
+  bar: {
     category: 'Hospitality',
-    description: 'Mobile app for a bar with a digital wallet, VIP tiers, table ordering and QR bookings.',
-    lede: "A bar's mobile app: digital wallet, VIP perks, table ordering and QR bookings to keep customers coming back.",
-    duration: '14 weeks (app + backend).',
-    results: 'Higher repeat visits and average ticket with the VIP programme.',
-    cases: [
-      { title: 'Ordering from the table', text: 'The customer scans a QR code, orders and pays from their phone. Shorter queues, faster turnover.' },
-      { title: 'Wallet and VIP perks', text: 'Digital balance, tiers and rewards that give people a reason to come back. Gamification applied to the business.' },
-    ],
-  },
-
-  'bar-admin': {
-    category: 'Hospitality',
-    description: 'Admin panel with real-time metrics plus order, booking, event and gamification management.',
-    lede: "The bar's control panel: live metrics, order and booking management, events and the gamification engine behind the app.",
-    duration: 'Built alongside the app.',
-    results: "The venue's operation centralised in a single panel.",
-    cases: [
-      { title: 'Real-time metrics', text: "The day's sales, tables and bookings live, so decisions happen on the spot." },
-      { title: 'End-to-end management', text: 'Orders, bookings, events and rewards all administered from the same place.' },
-    ],
+    description: "A bar's app and the panel that runs it: orders, bookings, wallet, promos and VIP tiers in a single system.",
+    lede: "An app for the bar's customers and a panel for the venue, connected in a single system.",
+    duration: '',
+    results: '',
+    cases: [],
   },
 
   pintureria: {
