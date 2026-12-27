@@ -93,6 +93,15 @@ export const projectsEn = {
     cases: [],
   },
 
+  'mayrea-momo': {
+    category: 'Auto Parts E-Commerce',
+    description: 'Two connected online stores: truck parts and car accessories, with a cart that moves from one to the other.',
+    lede: 'Two stores with their own character, truck parts and car accessories, and one shared cart.',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+
   bar: {
     category: 'Hospitality',
     description: "A bar's app and the panel that runs it: orders, bookings, wallet, promos and VIP tiers in a single system.",

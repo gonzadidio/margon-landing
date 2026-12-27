@@ -18,6 +18,7 @@ import BarCase from './components/bar/BarCase'
 import MvCase from './components/mv/MvCase'
 import GaslasCase from './components/gaslas/GaslasCase'
 import KabodhiCase from './components/kabodhi/KabodhiCase'
+import MayreaMomoCase from './components/mayrea/MayreaMomoCase'
 import AdminApp from './admin/AdminApp'
 import PortalApp from './portal/PortalApp'
 import { LanguageProvider } from './i18n'
@@ -68,6 +69,7 @@ export default function App() {
     if (slug === 'mv-automotores') return publico(<MvCase />)
     if (slug === 'gaslas') return publico(<GaslasCase />)
     if (slug === 'kabodhi') return publico(<KabodhiCase />)
+    if (slug === 'mayrea-momo') return publico(<MayreaMomoCase />)
     return publico(<ProjectDetail slug={slug} />)
   }
 
