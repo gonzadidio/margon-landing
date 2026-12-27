@@ -134,6 +134,22 @@ export const projects = [
     cases: [],
   },
   {
+    // El caso completo se arma en components/gaslas/.
+    slug: 'gaslas',
+    title: 'Distribuidora Gaslas',
+    category: 'E-Commerce mayorista',
+    group: 'E-Commerce',
+    type: 'web',
+    image: '/projects/gaslas/portada.webp',
+    tags: [],
+    description: 'Tienda online de una distribuidora: venta por bulto o por unidad, combos, pedido rápido pegando una lista y envío según la localidad.',
+    lede: 'La tienda online de una distribuidora que vende por bulto o por unidad, a familias y a comercios.',
+    url: 'https://distribuidoragaslas.com/',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
     // App de clientes y panel del local, en un solo caso. Se arma en
     // components/bar/. El nombre del bar no se muestra.
     slug: 'bar',

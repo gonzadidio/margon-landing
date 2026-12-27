@@ -84,6 +84,15 @@ export const projectsEn = {
     cases: [],
   },
 
+  gaslas: {
+    category: 'Wholesale E-Commerce',
+    description: "A wholesaler's online store: sales by the case or by the unit, bundles, quick orders from a pasted list and delivery by town.",
+    lede: 'The online store of a wholesaler that sells by the case or by the unit, to families and to shops.',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+
   bar: {
     category: 'Hospitality',
     description: "A bar's app and the panel that runs it: orders, bookings, wallet, promos and VIP tiers in a single system.",

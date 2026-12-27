@@ -5067,6 +5067,212 @@ html{scrollbar-width:thin;scrollbar-color:rgba(233,245,238,.16) transparent}
 }
 
 /* ============================================================
+   Caso Distribuidora Gaslas (prefijo .gl-)
+   Mezcla de las dos marcas: fondo, texto y barra son de Margon; el cartel
+   azul con borde negro, la píldora torcida y el amarillo, de Gaslas.
+   La condensada es la misma que carga el caso MV.
+   ============================================================ */
+.gl {
+  --gl-azul: #0349a9;
+  --gl-amarillo: #fec961;
+  --gl-tinta: #0e1a2b;
+  --gl-muted: #a0a8a5;
+  min-height: 100vh;
+  overflow-x: clip;
+  background:
+    radial-gradient(ellipse 60% 700px at 50% 420px, rgba(3, 73, 169, 0.32), transparent),
+    #0a0f0d;
+  color: #f4f6f8;
+}
+
+.gl-container {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.gl-topbar {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.gl-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gl-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gl-muted);
+  font-size: 13px;
+  transition: color 0.25s;
+}
+
+.gl-volver:hover { color: #fff; }
+
+.gl h1,
+.gl-section h2,
+.gl-llega h3 {
+  margin: 0;
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-weight: 600;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+
+/* ---- Hero: el cartel de oferta de la tienda ---- */
+.gl-hero { padding: 40px 0 72px; }
+
+.gl-cartel {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 48px;
+  padding: 60px 56px 190px;
+  border: 3px solid #000;
+  border-radius: 26px;
+  background: var(--gl-azul);
+}
+
+.gl-logo { position: absolute; top: 40px; right: 48px; width: 84px; height: 84px; }
+
+.gl-pildora {
+  display: inline-block;
+  margin-bottom: 26px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--gl-amarillo);
+  color: var(--gl-tinta);
+  font-size: 15px;
+  font-weight: 700;
+  transform: rotate(-2deg);
+}
+
+.gl h1 { color: #fff; font-size: clamp(54px, 8.4vw, 108px); text-transform: uppercase; }
+
+.gl-cartel-lado p { margin: 0; color: #e4edf9; font-size: 17px; line-height: 1.6; }
+
+.gl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 13px 24px;
+  border: 2px solid #000;
+  border-radius: 999px;
+  background: #fff;
+  color: #111;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.gl-btn:hover { background: var(--gl-amarillo); }
+
+.gl-captura {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+}
+
+.gl-hero-visual { position: relative; width: 90%; margin: -140px auto 0; padding-right: 8%; }
+
+.gl-celular {
+  position: absolute;
+  right: 0;
+  bottom: -36px;
+  width: 23%;
+  height: auto;
+  border: 6px solid #101418;
+  border-radius: 26px;
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.55);
+}
+
+/* ---- Secciones ---- */
+.gl-section { padding: 88px 0; }
+.gl-section h2 { color: #fff; font-size: clamp(38px, 5vw, 62px); }
+
+.gl-encabezado {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 48px;
+}
+
+.gl-section p { margin: 0; color: var(--gl-muted); font-size: 17px; line-height: 1.6; }
+
+/* La lista queda atrás y el pedido armado se le monta encima */
+.gl-lista {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: start;
+  margin-top: 48px;
+}
+
+.gl-lista img { grid-row: 1; }
+.gl-lista img:first-child { grid-column: 1 / 7; }
+
+.gl-lista img:last-child {
+  z-index: 1;
+  grid-column: 6 / 13;
+  margin-top: 84px;
+  outline: 5px solid var(--gl-amarillo);
+}
+
+.gl-combos {
+  display: grid;
+  grid-template-columns: minmax(0, 0.6fr) minmax(0, 1.4fr);
+  align-items: center;
+  gap: 56px;
+  padding-bottom: 112px;
+}
+
+.gl-combos p { margin-top: 18px; }
+
+/* ---- Cómo llega: franja amarilla ---- */
+.gl-llega { padding: 60px 0; background: var(--gl-amarillo); color: var(--gl-tinta); }
+
+.gl-llega ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px;
+  padding: 0;
+  list-style: none;
+}
+
+.gl-llega svg { color: var(--gl-azul); }
+.gl-llega h3 { margin-top: 16px; font-size: 34px; }
+.gl-llega p { margin: 10px 0 0; font-size: 16px; line-height: 1.55; }
+
+@media (max-width: 760px) {
+  .gl-container { width: calc(100% - 36px); }
+  .gl-hero { padding: 18px 0 48px; }
+  .gl-cartel { grid-template-columns: 1fr; gap: 24px; padding: 28px 22px 130px; border-radius: 20px; }
+  .gl-logo { position: static; width: 60px; height: 60px; }
+  .gl-pildora { font-size: 13px; }
+  .gl-hero-visual { width: 92%; margin-top: -100px; padding: 0 0 150px; }
+  .gl-celular { width: 50%; bottom: 0; right: -4px; }
+  .gl-section { padding: 52px 0; }
+  .gl-encabezado,
+  .gl-combos { grid-template-columns: 1fr; gap: 20px; }
+  .gl-lista { margin-top: 32px; }
+  .gl-lista img:first-child { grid-column: 1 / 12; }
+  .gl-lista img:last-child { grid-row: 2; grid-column: 1 / 13; margin-top: -56px; outline-width: 4px; }
+
+  /* Entera quedaría ilegible: se ven los dos primeros combos */
+  .gl-combos .gl-captura { height: 260px; object-fit: cover; object-position: left top; }
+  .gl-combos { padding-bottom: 72px; }
+  .gl-llega ul { grid-template-columns: 1fr; gap: 34px; }
+}
+
+/* ============================================================
    Panel interno · agregados del rediseño (ERP)
    ============================================================ */
 .ad-btn-danger{background:rgba(239,68,68,.12);color:#fca5a5}

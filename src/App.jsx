@@ -16,6 +16,7 @@ import AguilaSoftCase from './components/aguila/AguilaSoftCase'
 import GestioCase from './components/gestio/GestioCase'
 import BarCase from './components/bar/BarCase'
 import MvCase from './components/mv/MvCase'
+import GaslasCase from './components/gaslas/GaslasCase'
 import AdminApp from './admin/AdminApp'
 import PortalApp from './portal/PortalApp'
 import { LanguageProvider } from './i18n'
@@ -64,6 +65,7 @@ export default function App() {
     // bar-app y bar-admin eran dos casos: los links viejos siguen andando
     if (['bar', 'bar-app', 'bar-admin'].includes(slug)) return publico(<BarCase />)
     if (slug === 'mv-automotores') return publico(<MvCase />)
+    if (slug === 'gaslas') return publico(<GaslasCase />)
     return publico(<ProjectDetail slug={slug} />)
   }
 
