@@ -106,16 +106,6 @@ const es = {
     img: '',
   },
 
-  cierre: {
-    tituloAntes: '¿Tu',
-    tituloResaltado: 'negocio',
-    tituloDespues: 'necesita',
-    tituloLinea2: 'algo parecido?',
-    bajada: 'Diseñamos sistemas adaptados a cómo trabaja tu empresa.',
-    boton: 'Contanos tu proyecto',
-    verOtros: 'Ver otros proyectos',
-  },
-
   /** Etiquetas de los mockups en CSS (se ven cuando falta la captura real) */
   ui: {
     leadsNuevos: 'Leads nuevos',
@@ -271,16 +261,6 @@ const en = {
     eyebrow: 'The system',
     titulo: 'The whole sales and back-office process',
     destacado: 'on a single platform.',
-  },
-
-  cierre: {
-    tituloAntes: 'Does your',
-    tituloResaltado: 'business',
-    tituloDespues: 'need',
-    tituloLinea2: 'something like this?',
-    bajada: 'We design systems that fit the way your company actually works.',
-    boton: 'Tell us about your project',
-    verOtros: 'See other projects',
   },
 
   ui: {

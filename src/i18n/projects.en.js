@@ -129,10 +129,7 @@ export const projectsEn = {
     lede: 'An online wellness store that feels like its product: natural, warm and easy to browse.',
     duration: '',
     results: '',
-    cases: [
-      { title: 'An easy catalogue to browse', text: 'Adaptogens, scents, candles and bundles split by category, with search by name and a choice of sorting.' },
-      { title: 'Benefits always in sight', text: 'Bank transfer discount, instalments and shipping are visible while browsing the store, with no need to look for them.' },
-    ],
+    cases: [],
   },
 
   aguilasoft: {

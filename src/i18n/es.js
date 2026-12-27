@@ -237,5 +237,15 @@ export const es = {
     hablemos: 'Hablemos',
     conocerProyecto: 'Conocé el proyecto',
     volverProyectos: 'Volver a proyectos',
+    // Cierre común de las páginas de caso (CierreMargon)
+    cierre: {
+      tituloAntes: '¿Tu',
+      tituloResaltado: 'negocio',
+      tituloDespues: 'necesita',
+      tituloLinea2: 'algo parecido?',
+      bajada: 'Diseñamos sistemas adaptados a cómo trabaja tu empresa.',
+      boton: 'Contanos tu proyecto',
+      verOtros: 'Ver otros proyectos',
+    },
   },
 }

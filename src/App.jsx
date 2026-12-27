@@ -14,6 +14,7 @@ import PuntoBellaVistaCase from './components/pbv/PuntoBellaVistaCase'
 import ComexTrackerCase from './components/comex/ComexTrackerCase'
 import AguilaSoftCase from './components/aguila/AguilaSoftCase'
 import GestioCase from './components/gestio/GestioCase'
+import KabodhiCase from './components/kabodhi/KabodhiCase'
 import AdminApp from './admin/AdminApp'
 import PortalApp from './portal/PortalApp'
 import { LanguageProvider } from './i18n'
@@ -59,6 +60,7 @@ export default function App() {
     if (slug === 'comextracker') return publico(<ComexTrackerCase />)
     if (slug === 'aguilasoft') return publico(<AguilaSoftCase />)
     if (slug === 'gestio') return publico(<GestioCase />)
+    if (slug === 'kabodhi') return publico(<KabodhiCase />)
     return publico(<ProjectDetail slug={slug} />)
   }
 
