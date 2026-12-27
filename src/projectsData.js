@@ -13,18 +13,18 @@ import { projectsEn } from './i18n/projects.en.js'
 // "Otros proyectos" respeta este orden: el último que se suma va primero.
 export const projects = [
   {
-    // Confidencial: sin nombre del cliente, sin link y sin capturas. La
-    // portada es un dibujo propio. Se arma en components/aduanas/.
-    slug: 'sistema-aduanas',
-    title: 'Sistema de aduanas',
-    category: 'Comercio exterior',
+    // El sistema es confidencial: sin capturas ni link al ingreso. Las
+    // imágenes son de la landing pública. Se arma en components/seal/.
+    slug: 'seal',
+    title: 'Seal & Cía',
+    category: 'Sistema de gestión y landing',
     group: 'ERP',
     type: 'web',
-    image: '/projects/aduanas/portada.webp',
+    image: '/projects/seal/portada.webp',
     tags: [],
-    description: 'Un sistema a medida para comercio exterior: operaciones, depósito, transporte y facturación en un mismo lugar.',
-    lede: 'Operaciones, depósito, transporte y facturación en un mismo lugar.',
-    url: '',
+    description: 'Sistema de gestión y landing para una empresa de comercio exterior.',
+    lede: 'El sistema con el que organiza su trabajo y la web con la que se presenta.',
+    url: 'https://seal.up.railway.app/',
     duration: '',
     results: '',
     cases: [],
