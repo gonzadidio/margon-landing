@@ -166,6 +166,23 @@ export const projects = [
     cases: [],
   },
   {
+    // Dos tiendas del mismo negocio en un solo caso. Se arma en
+    // components/mayrea/, con el link a cada sitio.
+    slug: 'mayrea-momo',
+    title: 'Mayrea + Momo',
+    category: 'E-Commerce de repuestos',
+    group: 'E-Commerce',
+    type: 'web',
+    image: '/projects/mayrea-momo/portada.webp',
+    tags: [],
+    description: 'Dos tiendas online conectadas: repuestos para camiones y accesorios para autos, con un carrito que pasa de una a la otra.',
+    lede: 'Dos tiendas con carácter propio, repuestos para camiones y accesorios para autos, y un mismo carrito.',
+    url: '',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
     // App de clientes y panel del local, en un solo caso. Se arma en
     // components/bar/. El nombre del bar no se muestra.
     slug: 'bar',

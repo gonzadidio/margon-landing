@@ -5481,6 +5481,244 @@ html{scrollbar-width:thin;scrollbar-color:rgba(233,245,238,.16) transparent}
 }
 
 /* ============================================================
+   Caso Mayrea + Momo Accesorios (prefijo .mm-)
+   Margon pone el marco y la voz común (Inter sobre verde oscuro); cada
+   tienda conserva su color y su letra: Mayrea, azul noche y naranja con
+   Big Shoulders; Momo, verde carrera, amarillo y rojo con Unbounded.
+   ============================================================ */
+@font-face {
+  font-family: 'Big Shoulders';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/big-shoulders-800.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/unbounded-800.woff2') format('woff2');
+}
+
+.mm {
+  --mm-crema: #f4f2ea;
+  --mm-muted: #a9b1ad;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: #0a0f0d;
+  color: var(--mm-crema);
+}
+
+.mm-mayrea {
+  --tono: #ee6f37;
+  --sobre-tono: #140a03;
+  --fondo: #0f1317;
+  --letra: 'Big Shoulders', 'Arial Narrow', sans-serif;
+}
+
+.mm-momo {
+  --tono: #da291c;
+  --sobre-tono: #fff;
+  --fondo: #0b3325;
+  --letra: 'Unbounded', 'Arial Black', sans-serif;
+}
+
+.mm-container {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.mm-topbar {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.mm-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mm-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--mm-muted);
+  font-size: 13px;
+  transition: color 0.25s;
+}
+
+.mm-volver:hover { color: #fff; }
+
+/* ---- Hero ---- */
+.mm-hero-copy,
+.mm-encabezado {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 48px;
+}
+
+.mm-hero-copy { padding: 60px 0 48px; }
+
+.mm h1,
+.mm-carrito h2 {
+  margin: 0;
+  color: #fff;
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.mm h1 { font-size: clamp(42px, 6vw, 76px); }
+.mm-carrito h2 { font-size: clamp(32px, 4.2vw, 52px); }
+
+.mm-hero-copy p,
+.mm-encabezado p { margin: 0; color: var(--mm-muted); font-size: 17px; line-height: 1.6; }
+
+.mm-mitades { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+
+.mm-mitad {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: clamp(480px, 50vw, 700px);
+  overflow: hidden;
+  background: var(--fondo);
+}
+
+.mm-mitad::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 35%, rgba(5, 9, 10, 0.94) 88%);
+}
+
+.mm-mitad-fondo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.mm-mitad.mm-mayrea .mm-mitad-fondo { object-position: 50% 0; }
+.mm-mitad:hover .mm-mitad-fondo { transform: scale(1.03); }
+
+.mm-mitad-copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 0 44px max(24px, calc(50vw - 590px));
+}
+
+.mm-mitad.mm-momo .mm-mitad-copy { padding-left: 44px; }
+.mm-mitad-copy img { width: auto; height: 26px; }
+
+.mm-mitad strong {
+  margin: 16px 0 24px;
+  color: #fff;
+  font-family: var(--letra);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.mm-mitad.mm-mayrea strong { font-size: clamp(48px, 6vw, 88px); text-transform: uppercase; }
+.mm-mitad.mm-momo strong { font-size: clamp(30px, 3.9vw, 56px); letter-spacing: -0.03em; }
+
+.mm-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 20px;
+  background: var(--tono);
+  color: var(--sobre-tono);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* Las esquinas cortadas de los botones de Momo */
+.mm-momo .mm-btn { clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); }
+
+/* ---- Una sección por tienda ---- */
+.mm-tienda { padding: 104px 0; background: var(--fondo); }
+
+.mm-tienda h2 {
+  margin: 0;
+  color: #fff;
+  font-family: var(--letra);
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+.mm-tienda.mm-mayrea { margin-top: 6px; }
+.mm-tienda.mm-mayrea h2 { font-size: clamp(42px, 5.4vw, 72px); line-height: 0.98; text-transform: uppercase; }
+.mm-tienda.mm-momo h2 { font-size: clamp(27px, 3.4vw, 46px); line-height: 1.1; letter-spacing: -0.03em; }
+.mm-tienda.mm-momo p { color: #c6d4cb; }
+
+/* La cinta italiana de Momo separa las dos tiendas */
+.mm-tienda.mm-momo {
+  border-top: 9px solid;
+  border-image: linear-gradient(90deg, #00a651 33.3%, #f4f2ea 33.3% 66.6%, #da291c 66.6%) 1;
+}
+
+.mm-captura {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* ---- El carrito que pasa de una a otra ---- */
+.mm-carrito { padding: 104px 0 112px; }
+
+.mm-carritos { display: flex; align-items: center; gap: 28px; margin-top: 52px; }
+
+.mm-carritos img {
+  display: block;
+  min-width: 0;
+  height: auto;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.mm-carritos img:first-child { flex: 0 0 27%; width: 27%; border-top: 5px solid #da291c; }
+.mm-carritos img:last-child { flex: 1; width: 0; border-top: 5px solid #ee6f37; }
+
+.mm .cs-cierre { border-top: 1px solid rgba(255, 255, 255, 0.07); }
+
+@media (max-width: 760px) {
+  .mm-container { width: calc(100% - 36px); }
+  .mm-hero-copy,
+  .mm-encabezado { grid-template-columns: 1fr; gap: 20px; }
+  .mm-hero-copy { padding: 40px 0 32px; }
+  .mm-mitades { grid-template-columns: 1fr; }
+  .mm-mitad { height: 440px; }
+  .mm-mitad-copy,
+  .mm-mitad.mm-momo .mm-mitad-copy { padding: 0 18px 28px; }
+  .mm-tienda { padding: 60px 0; }
+  .mm-captura { margin-top: 32px; }
+
+  /* Enteras quedarían ilegibles: se recorta a lo que cuenta cada una */
+  .mm-captura { height: 330px; object-fit: cover; }
+  .mm-tienda.mm-mayrea .mm-captura { object-position: 50% 100%; }
+  .mm-tienda.mm-momo .mm-captura { object-position: 14% 0; }
+
+  .mm-carrito { padding: 60px 0 68px; }
+  .mm-carritos { flex-direction: column; align-items: stretch; gap: 14px; margin-top: 32px; }
+  .mm-carritos img:first-child { width: 72%; }
+  .mm-carritos img:last-child { width: 100%; }
+}
+
+/* ============================================================
    Panel interno · agregados del rediseño (ERP)
    ============================================================ */
 .ad-btn-danger{background:rgba(239,68,68,.12);color:#fca5a5}
