@@ -75,28 +75,31 @@ export const projectsEn = {
     ],
   },
 
-  'bar-app': {
-    category: 'Hospitality',
-    description: 'Mobile app for a bar with a digital wallet, VIP tiers, table ordering and QR bookings.',
-    lede: "A bar's mobile app: digital wallet, VIP perks, table ordering and QR bookings to keep customers coming back.",
-    duration: '14 weeks (app + backend).',
-    results: 'Higher repeat visits and average ticket with the VIP programme.',
-    cases: [
-      { title: 'Ordering from the table', text: 'The customer scans a QR code, orders and pays from their phone. Shorter queues, faster turnover.' },
-      { title: 'Wallet and VIP perks', text: 'Digital balance, tiers and rewards that give people a reason to come back. Gamification applied to the business.' },
-    ],
+  'mv-automotores': {
+    category: 'Car Dealership',
+    description: 'A car dealership website: catalogue with filters, a page per vehicle, WhatsApp enquiries and bookings to visit the showroom.',
+    lede: 'The stock with its prices, WhatsApp enquiries and a booking to go and see the car, all on one site.',
+    duration: '',
+    results: '',
+    cases: [],
   },
 
-  'bar-admin': {
+  gaslas: {
+    category: 'Wholesale E-Commerce',
+    description: "A wholesaler's online store: sales by the case or by the unit, bundles, quick orders from a pasted list and delivery by town.",
+    lede: 'The online store of a wholesaler that sells by the case or by the unit, to families and to shops.',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+
+  bar: {
     category: 'Hospitality',
-    description: 'Admin panel with real-time metrics plus order, booking, event and gamification management.',
-    lede: "The bar's control panel: live metrics, order and booking management, events and the gamification engine behind the app.",
-    duration: 'Built alongside the app.',
-    results: "The venue's operation centralised in a single panel.",
-    cases: [
-      { title: 'Real-time metrics', text: "The day's sales, tables and bookings live, so decisions happen on the spot." },
-      { title: 'End-to-end management', text: 'Orders, bookings, events and rewards all administered from the same place.' },
-    ],
+    description: "A bar's app and the panel that runs it: orders, bookings, wallet, promos and VIP tiers in a single system.",
+    lede: "An app for the bar's customers and a panel for the venue, connected in a single system.",
+    duration: '',
+    results: '',
+    cases: [],
   },
 
   pintureria: {

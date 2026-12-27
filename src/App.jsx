@@ -14,6 +14,9 @@ import PuntoBellaVistaCase from './components/pbv/PuntoBellaVistaCase'
 import ComexTrackerCase from './components/comex/ComexTrackerCase'
 import AguilaSoftCase from './components/aguila/AguilaSoftCase'
 import GestioCase from './components/gestio/GestioCase'
+import BarCase from './components/bar/BarCase'
+import MvCase from './components/mv/MvCase'
+import GaslasCase from './components/gaslas/GaslasCase'
 import KabodhiCase from './components/kabodhi/KabodhiCase'
 import AdminApp from './admin/AdminApp'
 import PortalApp from './portal/PortalApp'
@@ -60,6 +63,10 @@ export default function App() {
     if (slug === 'comextracker') return publico(<ComexTrackerCase />)
     if (slug === 'aguilasoft') return publico(<AguilaSoftCase />)
     if (slug === 'gestio') return publico(<GestioCase />)
+    // bar-app y bar-admin eran dos casos: los links viejos siguen andando
+    if (['bar', 'bar-app', 'bar-admin'].includes(slug)) return publico(<BarCase />)
+    if (slug === 'mv-automotores') return publico(<MvCase />)
+    if (slug === 'gaslas') return publico(<GaslasCase />)
     if (slug === 'kabodhi') return publico(<KabodhiCase />)
     return publico(<ProjectDetail slug={slug} />)
   }
