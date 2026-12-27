@@ -3,8 +3,8 @@
  *
  * Spanish stays the source of truth in projectsData.js (it also carries the
  * non-translatable parts: slug, image, tags, type, logo). This file only
- * overrides the copy, keyed by slug: `title` is a brand name so it never
- * changes, and any field left out simply falls back to Spanish.
+ * overrides the copy, keyed by slug: `title` is only overridden when it is a
+ * description and not a brand name, and any field left out simply falls back to Spanish.
  */
 
 export const projectsEn = {
@@ -97,6 +97,16 @@ export const projectsEn = {
     category: 'Auto Parts E-Commerce',
     description: 'Two connected online stores: truck parts and car accessories, with a cart that moves from one to the other.',
     lede: 'Two stores with their own character, truck parts and car accessories, and one shared cart.',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+
+  'sistema-aduanas': {
+    title: 'Customs system',
+    category: 'Foreign Trade',
+    description: 'A custom system for foreign trade: operations, warehouse, transport and billing in one place.',
+    lede: 'Operations, warehouse, transport and billing in one place.',
     duration: '',
     results: '',
     cases: [],

@@ -13,6 +13,23 @@ import { projectsEn } from './i18n/projects.en.js'
 // "Otros proyectos" respeta este orden: el último que se suma va primero.
 export const projects = [
   {
+    // Confidencial: sin nombre del cliente, sin link y sin capturas. La
+    // portada es un dibujo propio. Se arma en components/aduanas/.
+    slug: 'sistema-aduanas',
+    title: 'Sistema de aduanas',
+    category: 'Comercio exterior',
+    group: 'ERP',
+    type: 'web',
+    image: '/projects/aduanas/portada.webp',
+    tags: [],
+    description: 'Un sistema a medida para comercio exterior: operaciones, depósito, transporte y facturación en un mismo lugar.',
+    lede: 'Operaciones, depósito, transporte y facturación en un mismo lugar.',
+    url: '',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
     // Dos tiendas del mismo negocio en un solo caso. Se arma en
     // components/mayrea/, con el link a cada sitio.
     slug: 'mayrea-momo',
