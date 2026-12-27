@@ -5273,6 +5273,214 @@ html{scrollbar-width:thin;scrollbar-color:rgba(233,245,238,.16) transparent}
 }
 
 /* ============================================================
+   Caso Kabodhi (prefijo .kb-)
+   Mezcla de las dos marcas: el interior usa la tienda (crema, petróleo,
+   terracota y serifa Playfair) y el marco, el verde oscuro de Margon.
+   ============================================================ */
+.kb {
+  --kb-crema: #f5f1e8;
+  --kb-petroleo: #1c3a4f;
+  --kb-terracota: #a0622f;
+  --kb-texto: #5f5446;
+  --kb-margon: #0a0f0d;
+  --kb-serif: 'Playfair Display', Georgia, serif;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: var(--kb-crema);
+  color: var(--kb-texto);
+}
+
+.kb-container {
+  width: min(1240px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+/* ---- Encabezado: Margon, con la curva del encabezado de la tienda ---- */
+.kb-topbar {
+  position: relative;
+  z-index: 2;
+  height: 96px;
+  padding-bottom: 20px;
+  display: flex;
+  align-items: center;
+  background: var(--kb-margon);
+  border-radius: 0 0 50% 50% / 0 0 28px 28px;
+}
+
+.kb-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kb-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(245, 241, 232, 0.7);
+  font-size: 13px;
+  transition: color 0.25s;
+}
+
+.kb-volver:hover { color: #fff; }
+
+/* ---- Textos ---- */
+.kb h1,
+.kb-section h2,
+.kb-section h3 {
+  margin: 0;
+  color: var(--kb-petroleo);
+  font-family: var(--kb-serif);
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+.kb h1 { font-size: clamp(38px, 4.6vw, 64px); line-height: 1.1; letter-spacing: -0.015em; }
+.kb h1 em { display: block; color: var(--kb-terracota); }
+.kb-section h2 { font-size: clamp(30px, 3.5vw, 46px); line-height: 1.15; letter-spacing: -0.01em; }
+
+.kb-bajada {
+  max-width: 480px;
+  margin: 20px 0 0;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.kb-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+  padding: 15px 28px;
+  border-radius: 999px;
+  background: var(--kb-petroleo);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background-color 0.25s;
+}
+
+.kb-btn:hover { background: #122a3b; }
+.kb-btn:focus-visible { outline: 2px solid var(--kb-terracota); outline-offset: 3px; }
+
+.kb-captura {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 60px -24px rgba(60, 42, 20, 0.4);
+}
+
+/* ---- Hero ---- */
+.kb-hero { padding: 64px 0 110px; }
+
+.kb-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.kb-logo { width: 116px; height: auto; margin-bottom: 26px; }
+
+.kb-hero-visual { position: relative; padding: 0 32px 84px 0; }
+
+/* La forma orgánica que la tienda pone detrás de cada producto */
+.kb-mancha {
+  position: absolute;
+  inset: -52px -80px 6px -40px;
+  border-radius: 58% 42% 38% 62% / 46% 58% 42% 54%;
+  background: #e8d9c0;
+}
+
+.kb-hero-visual .kb-captura { position: relative; }
+
+.kb-celular {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 22%;
+  height: auto;
+  border: 5px solid var(--kb-margon);
+  border-radius: 24px;
+  box-shadow: 0 24px 48px -16px rgba(60, 42, 20, 0.55);
+}
+
+/* ---- Productos ---- */
+.kb-section { padding: 100px 0; }
+.kb-productos { background: #fff; }
+.kb-encabezado { max-width: 620px; }
+
+.kb-items {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 52px;
+}
+
+.kb-items img { width: 100%; height: auto; }
+.kb-items h3 { margin-top: 18px; font-size: 23px; }
+.kb-items p { margin: 5px 0 0; color: var(--kb-terracota); font-size: 15px; }
+
+/* ---- Catálogo ---- */
+.kb-dos {
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.kb-puntos { display: grid; gap: 14px; margin-top: 30px; }
+
+.kb-puntos li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--kb-petroleo);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.kb-puntos svg { flex-shrink: 0; margin-top: 3px; color: var(--kb-terracota); }
+
+/* ---- Ficha: vuelve el verde oscuro de Margon ---- */
+.kb-ficha {
+  background: radial-gradient(ellipse 75% 55% at 50% 45%, #14382c, var(--kb-margon) 78%);
+  border-radius: 50% 50% 0 0 / 48px 48px 0 0;
+}
+
+.kb-ficha h2 { max-width: 620px; margin-inline: auto; color: var(--kb-crema); text-align: center; }
+.kb-ficha .kb-captura { max-width: 980px; margin: 48px auto 0; box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.7); }
+
+.kb-detalles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  max-width: 980px;
+  margin: 48px auto 0;
+}
+
+.kb-detalles h3 { color: #e3c08f; font-size: 21px; }
+.kb-detalles p { margin: 8px 0 0; color: rgba(245, 241, 232, 0.72); font-size: 15px; line-height: 1.6; }
+
+@media (max-width: 900px) {
+  .kb-hero { padding: 44px 0 72px; }
+  .kb-section { padding: 68px 0; }
+  .kb-hero-grid,
+  .kb-dos { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .kb-hero-visual { padding: 0 12px 56px 0; }
+  .kb-mancha { inset: -28px -60px -16px -40px; }
+  .kb-items { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 18px; margin-top: 38px; }
+  .kb-detalles { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+}
+
+@media (max-width: 580px) {
+  .kb-container { width: calc(100% - 32px); }
+  .kb-volver span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .kb-items h3 { font-size: 20px; }
+}
+
+/* ============================================================
    Panel interno · agregados del rediseño (ERP)
    ============================================================ */
 .ad-btn-danger{background:rgba(239,68,68,.12);color:#fca5a5}

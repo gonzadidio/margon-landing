@@ -64,6 +64,22 @@ export const projects = [
     cases: [],
   },
   {
+    // El caso completo se arma en components/kabodhi/.
+    slug: 'kabodhi',
+    title: 'Kabodhi',
+    category: 'E-Commerce',
+    group: 'E-Commerce',
+    type: 'web',
+    image: '/projects/kabodhi.webp',
+    tags: [],
+    description: 'Tienda online de bienestar con adaptógenos, aromas y velas: catálogo por categoría, buscador y carrito.',
+    lede: 'Una tienda online de bienestar que se siente como su producto: natural, cálida y simple de recorrer.',
+    url: 'https://kabodhi.online/',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
     slug: 'handprox',
     title: 'HandProX',
     category: 'SaaS Deportivo',
@@ -200,24 +216,6 @@ export const projects = [
     cases: [
       { title: 'Fixtures automáticos', text: 'Se arman los cruces y el calendario solos a partir de los inscriptos. Cero armado manual.' },
       { title: 'Rankings y pagos', text: 'Ranking en vivo y cobro de inscripciones online con Stripe, todo integrado.' },
-    ],
-  },
-  {
-    slug: 'kabodhi',
-    title: 'Kabodhi',
-    category: 'E-Commerce',
-    group: 'E-Commerce',
-    type: 'web',
-    image: '/projects/kabodhi.webp',
-    tags: [],
-    description: 'Tienda online de bienestar con adaptógenos, aromas y velas: catálogo por categoría, buscador y carrito.',
-    lede: 'Una tienda online de bienestar que se siente como su producto: natural, cálida y simple de recorrer.',
-    url: 'https://kabodhi.online/',
-    duration: '',
-    results: '',
-    cases: [
-      { title: 'Catálogo fácil de recorrer', text: 'Adaptógenos, aromas, velas y combos separados por categoría, con buscador por nombre y orden a elección.' },
-      { title: 'Beneficios siempre a la vista', text: 'Descuento por transferencia, cuotas y envíos se ven mientras se recorre la tienda, sin tener que buscarlos.' },
     ],
   },
   {

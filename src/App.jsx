@@ -17,6 +17,7 @@ import GestioCase from './components/gestio/GestioCase'
 import BarCase from './components/bar/BarCase'
 import MvCase from './components/mv/MvCase'
 import GaslasCase from './components/gaslas/GaslasCase'
+import KabodhiCase from './components/kabodhi/KabodhiCase'
 import AdminApp from './admin/AdminApp'
 import PortalApp from './portal/PortalApp'
 import { LanguageProvider } from './i18n'
@@ -66,6 +67,7 @@ export default function App() {
     if (['bar', 'bar-app', 'bar-admin'].includes(slug)) return publico(<BarCase />)
     if (slug === 'mv-automotores') return publico(<MvCase />)
     if (slug === 'gaslas') return publico(<GaslasCase />)
+    if (slug === 'kabodhi') return publico(<KabodhiCase />)
     return publico(<ProjectDetail slug={slug} />)
   }
 
