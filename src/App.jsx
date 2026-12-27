@@ -19,6 +19,7 @@ import MvCase from './components/mv/MvCase'
 import GaslasCase from './components/gaslas/GaslasCase'
 import KabodhiCase from './components/kabodhi/KabodhiCase'
 import MayreaMomoCase from './components/mayrea/MayreaMomoCase'
+import AduanasCase from './components/aduanas/AduanasCase'
 import AdminApp from './admin/AdminApp'
 import PortalApp from './portal/PortalApp'
 import { LanguageProvider } from './i18n'
@@ -70,6 +71,7 @@ export default function App() {
     if (slug === 'gaslas') return publico(<GaslasCase />)
     if (slug === 'kabodhi') return publico(<KabodhiCase />)
     if (slug === 'mayrea-momo') return publico(<MayreaMomoCase />)
+    if (slug === 'sistema-aduanas') return publico(<AduanasCase />)
     return publico(<ProjectDetail slug={slug} />)
   }
 
