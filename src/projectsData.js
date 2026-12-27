@@ -17,7 +17,7 @@ export const projects = [
     // imágenes son de la landing pública. Se arma en components/seal/.
     slug: 'seal',
     title: 'Seal & Cía',
-    category: 'Sistema de gestión y landing',
+    category: 'Sistema de gestión aduanera',
     group: 'ERP',
     type: 'web',
     image: '/projects/seal/portada.webp',

@@ -103,7 +103,7 @@ export const projectsEn = {
   },
 
   seal: {
-    category: 'Management System & Landing Page',
+    category: 'Customs Management System',
     description: 'Management system and landing page for a foreign trade company.',
     lede: 'The system that organises its work and the website that introduces it.',
     duration: '',
