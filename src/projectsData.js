@@ -10,7 +10,73 @@ import { projectsEn } from './i18n/projects.en.js'
 // Las capturas usan por ahora la imagen que ya tenés (se repite); subí más a
 // /public/projects/ y sumalas al array `gallery` / a cada `case`.
 
+// "Otros proyectos" respeta este orden: el último que se suma va primero.
 export const projects = [
+  {
+    // Dos tiendas del mismo negocio en un solo caso. Se arma en
+    // components/mayrea/, con el link a cada sitio.
+    slug: 'mayrea-momo',
+    title: 'Mayrea + Momo',
+    category: 'E-Commerce de repuestos',
+    group: 'E-Commerce',
+    type: 'web',
+    image: '/projects/mayrea-momo/portada.webp',
+    tags: [],
+    description: 'Dos tiendas online conectadas: repuestos para camiones y accesorios para autos, con un carrito que pasa de una a la otra.',
+    lede: 'Dos tiendas con carácter propio, repuestos para camiones y accesorios para autos, y un mismo carrito.',
+    url: '',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
+    // El caso completo se arma en components/gaslas/.
+    slug: 'gaslas',
+    title: 'Distribuidora Gaslas',
+    category: 'E-Commerce mayorista',
+    group: 'E-Commerce',
+    type: 'web',
+    image: '/projects/gaslas/portada.webp',
+    tags: [],
+    description: 'Tienda online de una distribuidora: venta por bulto o por unidad, combos, pedido rápido pegando una lista y envío según la localidad.',
+    lede: 'La tienda online de una distribuidora que vende por bulto o por unidad, a familias y a comercios.',
+    url: 'https://distribuidoragaslas.com/',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
+    // El caso completo se arma en components/mv/.
+    slug: 'mv-automotores',
+    title: 'MV Automotores',
+    category: 'Agencia de autos',
+    group: 'Web',
+    type: 'web',
+    image: '/projects/mv/portada.webp',
+    tags: [],
+    description: 'Sitio de una agencia de autos: catálogo con filtros, ficha por vehículo, consulta por WhatsApp y turnos para visitar el local.',
+    lede: 'El stock con su precio, la consulta por WhatsApp y el turno para ir a ver el auto, en el mismo sitio.',
+    url: 'https://www.mvautomotores.com.ar/',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
+    // El caso completo se arma en components/kabodhi/.
+    slug: 'kabodhi',
+    title: 'Kabodhi',
+    category: 'E-Commerce',
+    group: 'E-Commerce',
+    type: 'web',
+    image: '/projects/kabodhi.webp',
+    tags: [],
+    description: 'Tienda online de bienestar con adaptógenos, aromas y velas: catálogo por categoría, buscador y carrito.',
+    lede: 'Una tienda online de bienestar que se siente como su producto: natural, cálida y simple de recorrer.',
+    url: 'https://kabodhi.online/',
+    duration: '',
+    results: '',
+    cases: [],
+  },
   {
     // El caso completo se arma en components/orbex/. Acá queda solo lo que
     // usa la tarjeta de la landing. Contenido a nivel producto: sin reglas
@@ -59,22 +125,6 @@ export const projects = [
     description: 'Seguimiento de operaciones de comercio exterior: embarques, documentación y estado de cada operación en un solo panel.',
     lede: 'Seguimiento de operaciones de comercio exterior de punta a punta: embarques, documentación y estado de cada operación en un mismo panel.',
     url: '',
-    duration: '',
-    results: '',
-    cases: [],
-  },
-  {
-    // El caso completo se arma en components/kabodhi/.
-    slug: 'kabodhi',
-    title: 'Kabodhi',
-    category: 'E-Commerce',
-    group: 'E-Commerce',
-    type: 'web',
-    image: '/projects/kabodhi.webp',
-    tags: [],
-    description: 'Tienda online de bienestar con adaptógenos, aromas y velas: catálogo por categoría, buscador y carrito.',
-    lede: 'Una tienda online de bienestar que se siente como su producto: natural, cálida y simple de recorrer.',
-    url: 'https://kabodhi.online/',
     duration: '',
     results: '',
     cases: [],
@@ -132,55 +182,6 @@ export const projects = [
       { title: 'Editor en tiempo real', text: 'Los usuarios personalizan su invitación y ven los cambios al instante, sin saber nada de diseño.' },
       { title: 'RSVP y gestión de invitados', text: 'Confirmaciones online, lista de invitados y recordatorios, todo centralizado para el organizador.' },
     ],
-  },
-  {
-    // El caso completo se arma en components/mv/.
-    slug: 'mv-automotores',
-    title: 'MV Automotores',
-    category: 'Agencia de autos',
-    group: 'Web',
-    type: 'web',
-    image: '/projects/mv/portada.webp',
-    tags: [],
-    description: 'Sitio de una agencia de autos: catálogo con filtros, ficha por vehículo, consulta por WhatsApp y turnos para visitar el local.',
-    lede: 'El stock con su precio, la consulta por WhatsApp y el turno para ir a ver el auto, en el mismo sitio.',
-    url: 'https://www.mvautomotores.com.ar/',
-    duration: '',
-    results: '',
-    cases: [],
-  },
-  {
-    // El caso completo se arma en components/gaslas/.
-    slug: 'gaslas',
-    title: 'Distribuidora Gaslas',
-    category: 'E-Commerce mayorista',
-    group: 'E-Commerce',
-    type: 'web',
-    image: '/projects/gaslas/portada.webp',
-    tags: [],
-    description: 'Tienda online de una distribuidora: venta por bulto o por unidad, combos, pedido rápido pegando una lista y envío según la localidad.',
-    lede: 'La tienda online de una distribuidora que vende por bulto o por unidad, a familias y a comercios.',
-    url: 'https://distribuidoragaslas.com/',
-    duration: '',
-    results: '',
-    cases: [],
-  },
-  {
-    // Dos tiendas del mismo negocio en un solo caso. Se arma en
-    // components/mayrea/, con el link a cada sitio.
-    slug: 'mayrea-momo',
-    title: 'Mayrea + Momo',
-    category: 'E-Commerce de repuestos',
-    group: 'E-Commerce',
-    type: 'web',
-    image: '/projects/mayrea-momo/portada.webp',
-    tags: [],
-    description: 'Dos tiendas online conectadas: repuestos para camiones y accesorios para autos, con un carrito que pasa de una a la otra.',
-    lede: 'Dos tiendas con carácter propio, repuestos para camiones y accesorios para autos, y un mismo carrito.',
-    url: '',
-    duration: '',
-    results: '',
-    cases: [],
   },
   {
     // App de clientes y panel del local, en un solo caso. Se arma en
