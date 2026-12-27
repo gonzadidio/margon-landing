@@ -2,6 +2,8 @@ import { ArrowRight, Mail, Calendar } from 'lucide-react'
 import AnimatedSection from './AnimatedSection'
 import { useI18n } from '../i18n'
 
+const EMAIL = 'gonzalodidioleal@gmail.com'
+
 export default function CTA() {
   const { t } = useI18n()
 
@@ -39,6 +41,12 @@ export default function CTA() {
               <Mail size={18} />
               {t('cta.boton')}
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+            </a>
+            <a
+              href={`mailto:${EMAIL}`}
+              className="inline-flex items-center rounded-xl border border-white/10 px-6 py-4 text-base font-medium text-surface-200/80 transition-colors hover:border-primary-500/40 hover:text-white"
+            >
+              {EMAIL}
             </a>
           </div>
 

@@ -10,6 +10,7 @@ import portal from './routes/portal.js'
 import casa from './routes/casa.js'
 import tele from './routes/tele.js'
 import { iniciarResumenDiario } from './digest.js'
+import { avisarPedido } from './avisos.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const distDir = path.join(__dirname, '..', 'dist')
@@ -33,6 +34,8 @@ app.post('/api/presupuesto', async (req, res, next) => {
         JSON.stringify(mods), Number(total) || 0, moneda || null, mensaje || null]
     )
     res.status(201).json(rows[0])
+    // Sin await: el mail no demora ni rompe la respuesta al visitante.
+    avisarPedido({ nombre, email, telefono, origen, modulos: mods, total, moneda, mensaje })
   } catch (e) { next(e) }
 })
 
