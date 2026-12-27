@@ -102,6 +102,15 @@ export const projectsEn = {
     cases: [],
   },
 
+  'tu-invitacion': {
+    category: 'Digital Invitations',
+    description: 'Digital invitations designed for each event, with replies from the phone and a panel for the host.',
+    lede: 'Digital invitations that open like an envelope, with a panel for the host.',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+
   seal: {
     category: 'Customs Management System',
     description: 'Management system and landing page for a foreign trade company.',
