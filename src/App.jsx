@@ -20,6 +20,7 @@ import GaslasCase from './components/gaslas/GaslasCase'
 import KabodhiCase from './components/kabodhi/KabodhiCase'
 import MayreaMomoCase from './components/mayrea/MayreaMomoCase'
 import SealCase from './components/seal/SealCase'
+import InvitacionCase from './components/invitacion/InvitacionCase'
 import AdminApp from './admin/AdminApp'
 import PortalApp from './portal/PortalApp'
 import { LanguageProvider } from './i18n'
@@ -72,6 +73,7 @@ export default function App() {
     if (slug === 'kabodhi') return publico(<KabodhiCase />)
     if (slug === 'mayrea-momo') return publico(<MayreaMomoCase />)
     if (slug === 'seal' || slug === 'sistema-aduanas') return publico(<SealCase />)
+    if (slug === 'tu-invitacion') return publico(<InvitacionCase />)
     return publico(<ProjectDetail slug={slug} />)
   }
 

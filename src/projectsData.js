@@ -13,11 +13,27 @@ import { projectsEn } from './i18n/projects.en.js'
 // "Otros proyectos" respeta este orden: el último que se suma va primero.
 export const projects = [
   {
+    // El caso se arma en components/invitacion/, con el link a la demo.
+    slug: 'tu-invitacion',
+    title: 'Tu Invitación',
+    category: 'Invitaciones digitales',
+    group: 'Web',
+    type: 'web',
+    image: '/projects/tu-invitacion/portada.webp',
+    tags: [],
+    description: 'Invitaciones digitales diseñadas para cada evento, con confirmación desde el celular y un panel para quien organiza.',
+    lede: 'Invitaciones digitales que se abren como un sobre, con un panel para quien organiza.',
+    url: 'https://tuinvitacion.invitinteractivas.workers.dev/demo/',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
     // El sistema es confidencial: sin capturas ni link al ingreso. Las
     // imágenes son de la landing pública. Se arma en components/seal/.
     slug: 'seal',
     title: 'Seal & Cía',
-    category: 'Sistema de gestión y landing',
+    category: 'Sistema de gestión aduanera',
     group: 'ERP',
     type: 'web',
     image: '/projects/seal/portada.webp',

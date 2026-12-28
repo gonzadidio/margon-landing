@@ -5925,6 +5925,200 @@ html{scrollbar-width:thin;scrollbar-color:rgba(233,245,238,.16) transparent}
 }
 
 /* ============================================================
+   Caso Tu Invitación (prefijo .ti-)
+   Mezcla de las dos marcas: la barra y el cierre son de Margon; la noche
+   violeta y el degradé, del sitio; el papel crema y el oliva, de la
+   invitación de la demo.
+   ============================================================ */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-700.woff2') format('woff2');
+}
+
+.ti {
+  --ti-papel: #f4efe4;
+  --ti-oliva: #59633a;
+  --ti-muted: #b3adcb;
+  min-height: 100vh;
+  overflow-x: clip;
+  background:
+    radial-gradient(760px 640px at 88% 420px, rgba(124, 58, 237, 0.34), transparent),
+    radial-gradient(620px 560px at 0 760px, rgba(255, 108, 55, 0.13), transparent),
+    #0a0f0d;
+  color: #f4f2ff;
+}
+
+.ti-container {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.ti-topbar {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.ti-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ti-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ti-muted);
+  font-size: 13px;
+  transition: color 0.25s;
+}
+
+.ti-volver:hover { color: #fff; }
+
+.ti h1,
+.ti-invitado h2,
+.ti-panel h2 {
+  margin: 0;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+/* ---- Hero ---- */
+.ti-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 64px;
+  padding: 64px 0 96px;
+}
+
+.ti h1 { font-size: clamp(42px, 6vw, 82px); }
+
+.ti h1 em {
+  display: block;
+  padding-bottom: 0.1em;
+  background: linear-gradient(90deg, #ff8a5c, #f472d0, #a78bfa, #38bdf8);
+  background-clip: text;
+  color: transparent;
+  font-style: normal;
+}
+
+.ti-hero p { max-width: 50ch; margin: 22px 0 0; color: var(--ti-muted); font-size: 17px; line-height: 1.65; }
+
+.ti-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 32px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  background: #fff;
+  color: #14101f;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.ti-btn:hover { background: #e6dcff; }
+
+.ti-celular {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 9px solid #17131f;
+  border-radius: 44px;
+  background: var(--ti-papel);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 40px 80px rgba(0, 0, 0, 0.5);
+}
+
+.ti-celular img { display: block; width: 100%; height: auto; }
+
+.ti-sobre {
+  width: min(340px, 100%);
+  margin-inline: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.ti-sobre:focus-visible { outline: none; }
+.ti-sobre:focus-visible .ti-celular { outline: 3px solid #a78bfa; outline-offset: 5px; }
+
+.ti-sobre .ti-sobre-abierto { position: absolute; inset: 0; opacity: 0; transition: opacity 0.7s ease; }
+.ti-sobre--abierto .ti-sobre-abierto { opacity: 1; }
+
+.ti-pista { display: block; margin-top: 20px; font-size: 15px; font-weight: 600; }
+
+/* ---- Lo que ve el invitado ---- */
+.ti-invitado {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 56px;
+  padding: 72px 0 120px;
+}
+
+.ti-invitado h2,
+.ti-panel h2 { font-size: clamp(34px, 4.2vw, 54px); }
+
+.ti-invitado-texto { padding-top: 90px; }
+.ti-invitado-texto p { margin: 20px 0 0; color: var(--ti-muted); font-size: 17px; line-height: 1.65; }
+
+.ti-invitado figure { margin: 0; }
+.ti-invitado figure:last-child { margin-top: 90px; }
+.ti-invitado .ti-celular { border-width: 7px; border-radius: 34px; }
+.ti-invitado figcaption { margin-top: 20px; color: #dcd7ee; font-size: 15px; line-height: 1.55; }
+
+/* ---- Panel ---- */
+.ti-panel { padding: 96px 0 72px; background: var(--ti-papel); color: #2d2f22; }
+
+.ti-panel-texto {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 56px;
+}
+
+.ti-panel h2 { color: var(--ti-oliva); }
+.ti-panel-texto p { margin: 0; color: #55574a; font-size: 17px; line-height: 1.65; }
+
+.ti-panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 56px;
+  border: 1px solid #ddd5c1;
+  border-radius: 18px;
+  box-shadow: 0 30px 60px -30px rgba(70, 66, 40, 0.45);
+}
+
+.ti-nota { margin: 22px 0 0; color: #6a6b5c; font-size: 14px; }
+
+@media (max-width: 760px) {
+  .ti-container { width: calc(100% - 36px); }
+  .ti-hero { grid-template-columns: 1fr; gap: 48px; padding: 40px 0 56px; }
+  .ti-sobre { width: 280px; }
+  .ti-invitado { grid-template-columns: 1fr 1fr; gap: 36px 16px; padding: 48px 0 72px; }
+  .ti-invitado-texto { grid-column: 1 / -1; padding-top: 0; }
+  .ti-invitado figure:last-child { margin-top: 36px; }
+  .ti-invitado .ti-celular { border-width: 5px; border-radius: 24px; }
+  .ti-invitado figcaption { font-size: 14px; }
+  .ti-panel { padding: 64px 0 48px; }
+  .ti-panel-texto { grid-template-columns: 1fr; gap: 18px; }
+  .ti-panel img { margin-top: 32px; height: 340px; object-fit: cover; object-position: left top; }
+}
+
+/* ============================================================
    Panel interno · agregados del rediseño (ERP)
    ============================================================ */
 .ad-btn-danger{background:rgba(239,68,68,.12);color:#fca5a5}
