@@ -21,6 +21,7 @@ import KabodhiCase from './components/kabodhi/KabodhiCase'
 import MayreaMomoCase from './components/mayrea/MayreaMomoCase'
 import SealCase from './components/seal/SealCase'
 import InvitacionCase from './components/invitacion/InvitacionCase'
+import NuveCase from './components/nuve/NuveCase'
 import AdminApp from './admin/AdminApp'
 import PortalApp from './portal/PortalApp'
 import { LanguageProvider } from './i18n'
@@ -74,6 +75,7 @@ export default function App() {
     if (slug === 'mayrea-momo') return publico(<MayreaMomoCase />)
     if (slug === 'seal' || slug === 'sistema-aduanas') return publico(<SealCase />)
     if (slug === 'tu-invitacion') return publico(<InvitacionCase />)
+    if (slug === 'nuve') return publico(<NuveCase />)
     return publico(<ProjectDetail slug={slug} />)
   }
 

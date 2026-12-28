@@ -13,6 +13,22 @@ import { projectsEn } from './i18n/projects.en.js'
 // "Otros proyectos" respeta este orden: el último que se suma va primero.
 export const projects = [
   {
+    // El caso se arma en components/nuve/, con el link a la tienda.
+    slug: 'nuve',
+    title: 'Nüve',
+    category: 'Perfumería online',
+    group: 'E-Commerce',
+    type: 'web',
+    image: '/projects/nuve/portada.webp',
+    tags: [],
+    description: 'Tienda online de fragancias originales, con estética de vidriera y más de cien perfumes.',
+    lede: 'Una vidriera negra para más de cien perfumes originales.',
+    url: 'https://nuvearg.com/',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+  {
     // El caso se arma en components/invitacion/, con el link a la demo.
     slug: 'tu-invitacion',
     title: 'Tu Invitación',
