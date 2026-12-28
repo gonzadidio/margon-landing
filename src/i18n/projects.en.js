@@ -102,6 +102,15 @@ export const projectsEn = {
     cases: [],
   },
 
+  nuve: {
+    category: 'Online Perfume Store',
+    description: 'An online store for original fragrances, styled like a shop display, with over a hundred perfumes.',
+    lede: 'A black display for over a hundred original perfumes.',
+    duration: '',
+    results: '',
+    cases: [],
+  },
+
   'tu-invitacion': {
     category: 'Digital Invitations',
     description: 'Digital invitations designed for each event, with replies from the phone and a panel for the host.',
